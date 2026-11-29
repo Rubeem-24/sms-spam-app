@@ -2,7 +2,7 @@
 
 An end-to-end machine learning project that classifies SMS messages as **spam** or **ham** (not spam). It covers the full pipeline: data loading, text cleaning, TF-IDF feature extraction, training and comparing six algorithms, saving the best model, and deploying it to the cloud as a live web app.
 
-**🔗 Live App:** https://sms-spam-app-by-rubeem.streamlit.app
+**🔗 Live App:** https://sms-spam-app-by-rubeem-058.streamlit.app/
 
 ---
 
