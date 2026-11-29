@@ -205,7 +205,7 @@ The repository may also contain the Task 1 notebooks (the instructor's Emotion P
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Rubeem-24/ml_assignment_4.git
+git clone https://github.com/Rubeem-24/sms-spam-app.git
 cd ml_assignment_4
 ```
 
@@ -307,7 +307,7 @@ The app is deployed for free on **Streamlit Community Cloud**:
 
 **Rubeem Afzal**
 Registration No: FA24-BED-058
-BS (CS), COMSATS University Islamabad, Lahore Campus
+BS EDS, COMSATS University Islamabad, Lahore Campus
 GitHub: [@Rubeem-24](https://github.com/Rubeem-24)
 
 ---
