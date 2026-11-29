@@ -162,7 +162,7 @@ The app is built with **Streamlit** and hosted on **Streamlit Community Cloud**.
 
 **How to use it:**
 
-1. Open the live link: https://sms-spam-app-by-rubeem.streamlit.app
+1. Open the live link: https://sms-spam-app-by-rubeem-058.streamlit.app/
 2. Type or paste an SMS message into the text box.
 3. Click **Predict**.
 4. The app shows whether the message is **spam** or **ham**.
